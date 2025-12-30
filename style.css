@@ -1,0 +1,417 @@
+*{
+    padding: 0px;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    padding: 0px 20px;
+    display: flex;
+    align-items: center;
+    height:100vh;
+    background: url(assest/bg.jpg)  no-repeat center center fixed;
+    background-size: cover;
+}
+.spongbob {
+    position: relative;
+    width: 350px;
+    height: 350px;
+    top: 0%;
+    left: 0%;
+    transition: 3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.bodykolo {
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+.front{
+
+width: 80%;
+    background-color: rgb(85, 71, 71);
+
+}
+.back{
+
+width: 20%;
+box-shadow: 1px 1px 2px rgba(42, 42, 39, 0.203);
+transform: skew(1deg) rotateY(2deg) translateX(4px);
+background-color: rgb(232, 228, 10);
+position: relative;
+z-index: 1;
+}
+.back .hand{
+position: relative;
+    width: 31px;
+    height: 60%;
+    background: rgb(232, 228, 10);
+    transform: rotateZ(45deg);
+    top: 40%;
+    left: -51px;
+    border: 1px inset;
+    border-top: transparent;
+    border-bottom-left-radius: 50%;
+}
+.front .hand{
+    position: absolute;
+    width: 31px;
+    height: 54%;
+    background: rgb(232, 228, 10);
+    transform: rotateZ(-37deg);
+    top: 44%;
+    right: -53px;
+    border: 1px inset;
+    border-bottom-left-radius: 50%;
+    border-left: transparent;
+    border-top: transparent;
+}
+.footerBack{
+    height: 30%;
+    width: 100%;
+position: absolute;
+bottom: 0;
+}
+.footerBack .first{
+     height: 50%;
+     width: 100%;
+    background-color: rgb(255, 255, 255);
+}
+
+.footerBack .two{
+     height: 50%;
+    background-color: rgb(138, 59, 3);
+    position: relative;
+}
+.footerBack .two::after{
+    content: "";
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left:  15%;
+    height: 10%;
+    background-color: rgb(0, 0, 0);
+    width: 70%;
+}
+
+.front header{
+  height: 70%;
+  background-color:  rgb(232, 228, 10);
+}
+.front section.body{
+    height: 30%;
+}
+.front section.body .first{
+    height: 50%;
+    background-color: rgb(255, 255, 255);
+        display: flex;
+    justify-content: center;
+    position: relative;
+}
+.front section.body .first::after{
+    content: "";
+    position: absolute;
+    right: 15%;
+     border: 20px solid ;
+
+border-color:rgb(0, 0, 0) transparent transparent;
+
+                                                                  
+}
+.front section.body .first::before{
+    content: "";
+    position: absolute;
+    left: 20%;
+    transform: translateX(-50%);
+     border: 20px solid ;
+border-color:rgb(13, 13, 13) transparent transparent;
+
+}
+.suit {
+    height: 0;
+    width: 0;
+   border: 16px solid ;
+
+border-color:rgb(175, 0, 0) transparent transparent;
+position: relative;
+}
+.suit::after{
+    content: "";
+    position: absolute;
+    left: -13px;
+    height: 28px;
+    width: 28px;
+    background-color: rgb(175, 0, 0);
+    transform: rotate(45deg);
+}
+
+.front section.body .two{
+    height: 50%;
+    background-color: rgb(138, 59, 3);
+}
+.front section.body .two .lineCenter{
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 10%;
+    background-color: rgb(33, 32, 32);
+    width: 50%;
+}
+.lineCenter::after{
+    content: "";
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left:  calc(100% + 10px);
+    height: 100%;
+    background-color: rgb(0, 0, 0);
+    width: 35%;
+}
+.lineCenter::before{
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: calc(100% + 10px);
+    height: 100%;
+        transform: translateY(-50%);
+    background-color: rgb(0, 0, 0);
+    width: 35%;
+}
+
+
+.eyes{
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    width: 100%;
+    height: 60%;
+    position: relative;
+}
+.eyes::after{
+    content: "";
+    position: absolute;
+    top: 87%;
+    left: 24%;
+    transform: translate(-50%) rotate(30deg);
+    background-color: rgb(232, 228, 10);
+    width: 33px;
+    height: 15px;
+    border-radius: 50%;
+    border: 2px solid red;
+    border-bottom: transparent;
+}
+.eyes::before{
+    content: ". .";
+    position: absolute;
+    top: 88%;
+    left: 22%;
+    transform: translate(-50%) rotate(30deg);
+    color: rgb(164, 40, 18);
+
+}
+.eyes .eye1, .eyes .eye2{
+width: 100px;
+height: 100px;
+border-radius: 50%;
+background-color: rgb(255, 255, 255);
+border: 2px solid black;
+box-shadow: 1px 5px 10px rgba(42, 41, 40, 0.449);
+position: relative;
+}
+.eyes .eye1{
+transform: translateX(10px);
+}
+.eyes .eye1 .Eyelashes1{
+position: absolute;
+background-color: black;
+width: 6px;
+height: 15px;
+bottom: 100%;
+left: 60%;
+transform: translate(-50%) rotate(5deg);
+box-shadow: 1px 5px 10px rgba(42, 41, 40, 0.449);
+
+}
+.eyes .eye1 .Eyelashes2{
+position: absolute;
+background-color: black;
+width: 6px;
+height: 15px;
+bottom: 100%;
+left: 40%;
+transform: translate(-50%)rotate(-10deg);
+box-shadow: 1px 5px 10px rgba(42, 41, 40, 0.449);
+
+}
+.eyes .eye1 .Eyelashes3{
+position: absolute;
+background-color: black;
+width: 6px;
+height: 17px;
+bottom: 92%;
+left: 20%;
+transform: translate(-50%) rotate(-15deg);
+box-shadow: 1px 5px 10px rgba(42, 41, 40, 0.449);
+
+}
+.eyes .eye1 .BlackEye{
+position: absolute;
+background-color: black;
+width: 25px;
+height: 25px;
+bottom: 35%;
+left: 60%;
+border-radius: 50%;
+transform: translate(-50%) ;
+box-shadow: 1px 1px 2px rgba(42, 41, 40, 0.449);
+border: double 5px #34c5d2;
+
+}
+.eyes .eye2 .BlackEye{
+position: absolute;
+background-color: black;
+width: 25px;
+height: 25px;
+bottom: 33%;
+left: 60%;
+border-radius: 50%;
+transform: translate(-50%) ;
+box-shadow: 1px 1px 3px rgba(42, 41, 40, 0.449);
+border: double 5px #34c5d2;
+
+}
+
+
+.eyes .eye2 .Eyelashes1{
+position: absolute;
+background-color: black;
+width: 6px;
+height: 15px;
+bottom: 100%;
+left: 60%;
+transform: translate(-50%) rotate(5deg);
+box-shadow: 1px 5px 10px rgba(42, 41, 40, 0.449);
+
+}
+.eyes .eye2 .Eyelashes2{
+position: absolute;
+background-color: black;
+width: 6px;
+height: 15px;
+bottom: 100%;
+left: 40%;
+transform: translate(-50%)rotate(-10deg);
+box-shadow: 1px 5px 10px rgba(42, 41, 40, 0.449);
+
+}
+.eyes .eye2 .Eyelashes3{
+position: absolute;
+background-color: black;
+width: 6px;
+height: 17px;
+bottom: 92%;
+left: 20%;
+transform: translate(-50%) rotate(-15deg);
+box-shadow: 1px 5px 10px rgba(42, 41, 40, 0.449);
+
+}
+
+
+.nose{
+    background-color: rgb(232, 228, 10);
+    border: 3px solid rgb(28, 28, 29);
+    width: 70px;
+    height: 20px;
+    position: relative;
+    left: 60%;
+    top: -12px;
+    transform: rotate(-25deg);
+    border-end-end-radius: 50%;
+    border-start-end-radius: 50%;
+    border-start-start-radius: 50%;
+    border-left: transparent;
+}
+
+.Mouth {
+    background-color: rgb(228, 142, 142);
+    width: 30%;
+    height: 12px;
+    border: 2px solid black;
+    border-radius: 20px;
+    margin: 10px auto 0px;
+    position: relative;
+    overflow: hidden;
+}
+
+.Mouth.talk {
+    animation: talk 0.25s infinite alternate;
+}
+
+@keyframes talk {
+    0% {
+        height: 10px;
+        border-radius: 25px;
+    }
+    100% {
+        height: 45px;
+        border-radius: 10px;
+    }
+}
+
+.Mouth::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 30%;
+    background-color: rgb(255, 255, 255);
+    width: 20px;
+    height: 10px;
+}
+.Mouth::before{
+       content: "";
+    position: absolute;
+        top: 0;
+    left: 60%;
+    background-color: rgb(255, 255, 255);
+    width: 20px;
+    height: 10px;
+
+}
+footer{
+    width: 100%;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.footright, .footleft{
+    width: 25px;
+    height: 100%;
+    background-color: rgb(0, 0, 0);
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.205);
+    position: relative;
+    z-index: -1;
+}
+.footright::after, .footleft::after{
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 70px;
+    height: 35px;
+    background:linear-gradient(rgb(154, 130, 21),rgb(0, 0, 0) ,rgb(208, 211, 6)) ;
+    border-end-start-radius: 30%;
+    border-start-end-radius: 30%;
+    border-end-end-radius: 30%;
+}
+
+.btntalk{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    background-color: rgb(20, 21, 23);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
